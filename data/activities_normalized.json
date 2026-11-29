@@ -5988,5 +5988,18 @@
     "start_date_local": "2026-11-28T07:10:26Z",
     "type": "Hike",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 10418.0,
+    "elevation_gain": 429.0,
+    "id": "21165134094",
+    "moving_time": 9766.0,
+    "name": "PR6 / PR6.1 \u00b7 Levada das 25 Fontes / Levada do Risco",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-11-29T07:20:52Z",
+    "type": "Hike",
+    "year": 2026
   }
 ]
