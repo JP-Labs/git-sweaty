@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:07:00.368428+00:00",
+  "generated_at": "2026-12-04T22:24:39.825439+00:00",
   "years": {
     "2024": {
       "Ride": {
@@ -4179,6 +4179,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 5307.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            "21225865338"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 4697.0
         }
       },
       "Yoga": {

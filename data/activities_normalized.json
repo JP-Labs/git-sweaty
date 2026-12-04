@@ -6001,5 +6001,18 @@
     "start_date_local": "2026-11-29T07:20:52Z",
     "type": "Hike",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21225865338",
+    "moving_time": 4697.0,
+    "name": "Upper Body + Right Leg Day \ud83e\udd72",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-04T13:03:05Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
