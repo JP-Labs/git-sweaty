@@ -6027,5 +6027,18 @@
     "start_date_local": "2026-12-05T09:07:10Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 12962.5,
+    "elevation_gain": 166.0,
+    "id": "21253724689",
+    "moving_time": 2403.0,
+    "name": "Sanftes Rollentraining mit Adiletten",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-06T19:16:02Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
