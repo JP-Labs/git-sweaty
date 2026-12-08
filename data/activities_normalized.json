@@ -6040,5 +6040,18 @@
     "start_date_local": "2026-12-06T19:16:02Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21262598805",
+    "moving_time": 4113.0,
+    "name": "Monday Gym",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-07T16:34:49Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
