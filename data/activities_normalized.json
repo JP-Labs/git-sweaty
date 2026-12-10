@@ -6066,5 +6066,18 @@
     "start_date_local": "2026-12-08T17:58:24Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 2075.0,
+    "elevation_gain": 0.0,
+    "id": "21282021991",
+    "moving_time": 2257.0,
+    "name": "\ud83d\udd55",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-09T06:05:15Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
