@@ -6047,7 +6047,7 @@
     "elevation_gain": 0.0,
     "id": "21262598805",
     "moving_time": 4113.0,
-    "name": "Monday Gym",
+    "name": "B\u00e4nderriss Routine",
     "raw_activity_type": "WeightTraining",
     "raw_type": "WeightTraining",
     "start_date_local": "2026-12-07T16:34:49Z",
@@ -6077,6 +6077,32 @@
     "raw_activity_type": "Swim",
     "raw_type": "Swim",
     "start_date_local": "2026-12-09T06:05:15Z",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21299793772",
+    "moving_time": 4564.0,
+    "name": "Thursday Gym \u2614\ufe0f",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-10T17:45:20Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 2000.0,
+    "elevation_gain": 0.0,
+    "id": "21305125168",
+    "moving_time": 2521.0,
+    "name": "Pull B(u)oy",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-11T06:20:51Z",
     "type": "Swim",
     "year": 2026
   }
