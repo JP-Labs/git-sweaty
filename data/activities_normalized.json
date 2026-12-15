@@ -6131,5 +6131,18 @@
     "start_date_local": "2026-12-13T20:18:05Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21345071344",
+    "moving_time": 4850.0,
+    "name": "Einseitiger Muskelkater",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-14T18:07:01Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
