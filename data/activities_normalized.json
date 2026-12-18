@@ -6170,5 +6170,31 @@
     "start_date_local": "2026-12-16T06:08:15Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 2000.0,
+    "elevation_gain": 0.0,
+    "id": "21385015060",
+    "moving_time": 2244.0,
+    "name": "Rentner verwirren mich",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-18T06:12:00Z",
+    "type": "Swim",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21388430752",
+    "moving_time": 5401.0,
+    "name": "Friday Gym",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-18T13:41:13Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
