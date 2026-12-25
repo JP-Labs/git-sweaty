@@ -6222,5 +6222,18 @@
     "start_date_local": "2026-12-24T15:24:23Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 4694.4,
+    "elevation_gain": 20.0,
+    "id": "21458726126",
+    "moving_time": 1290.0,
+    "name": "Weihnachtliche Radbegleitung",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-24T22:14:34Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
