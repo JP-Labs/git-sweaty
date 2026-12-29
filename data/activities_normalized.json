@@ -6248,5 +6248,18 @@
     "start_date_local": "2026-12-26T14:05:02Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21510303598",
+    "moving_time": 5916.0,
+    "name": "Tuesday Gym",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-29T14:01:52Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
