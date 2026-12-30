@@ -6261,5 +6261,18 @@
     "start_date_local": "2026-12-29T14:01:52Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 2575.0,
+    "elevation_gain": 0.0,
+    "id": "21518070200",
+    "moving_time": 2926.0,
+    "name": "Urlaubswecker auf 5:25 Uhr",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-30T06:11:34Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
