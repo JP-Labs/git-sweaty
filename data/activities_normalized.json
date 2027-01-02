@@ -6300,5 +6300,31 @@
     "start_date_local": "2027-01-01T13:55:02Z",
     "type": "WeightTraining",
     "year": 2027
+  },
+  {
+    "date": "2027-01-02",
+    "distance": 2150.0,
+    "elevation_gain": 0.0,
+    "id": "21553972430",
+    "moving_time": 2386.0,
+    "name": "Neues Jahr, dieselben Rentner",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2027-01-02T09:24:13Z",
+    "type": "Swim",
+    "year": 2027
+  },
+  {
+    "date": "2027-01-02",
+    "distance": 15408.0,
+    "elevation_gain": 376.0,
+    "id": "21555715024",
+    "moving_time": 3602.0,
+    "name": "2027 einrollen \ud83e\udedc",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2027-01-02T12:05:13Z",
+    "type": "VirtualRide",
+    "year": 2027
   }
 ]
